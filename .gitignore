@@ -1,0 +1,23 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.sln.docstates
+.vs/
+
+## NuGet
+packages/
+
+## IDE
+.idea/
+*.swp
+.vscode/
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Secrets
+.env
+*.env.local
